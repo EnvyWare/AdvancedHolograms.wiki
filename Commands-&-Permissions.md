@@ -14,7 +14,13 @@ Aliases:
 When showing usage parameters surrounded by `<>` are required and those surrounded by `()` are optional.
 
 ### Help Command
-This command isn't currently implemented. However, in the future it will link to this page (or have a paginated system for listing all potential commands in game). Pending future update.
+Help command has been added in game. `/hd help` or `/hd` for information on all commands.
+
+### List Command
+Lists all holograms on the server.
+
+Usage: `/hd list (page)`
+Permission: `advancedholograms.command.list`
 
 ### Create Command
 This command is used for initially creating holograms on your server.

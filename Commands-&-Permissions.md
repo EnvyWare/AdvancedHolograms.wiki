@@ -102,7 +102,13 @@ Permission: `advancedholograms.command.copy`
 Aliases:
 * `/hd duplicate <hologram> <newId>`
 
+### Create from file Command
+This command is used for creating a hologram from a .txt file specified in the arguments.
 
+Usage: `/hd createff <hologram> <path>`
+Permission: `advancedholograms.command.file.copy`
+Aliases:
+* `/hd createfromfile <hologram> <path>`
 
 
 

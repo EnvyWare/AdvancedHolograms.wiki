@@ -1,4 +1,4 @@
-Currently the only placeholder is {empty} which creates an invisible blank line for improved formatting. 
+{empty} creates an invisible blank line for improved formatting. 
 
 For player specific placeholders use the ForgePlaceholderAPI found [here](https://github.com/Pixelmon-Development/ForgePlaceholderAPI/releases).
 
